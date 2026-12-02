@@ -4,7 +4,7 @@
 import { $, $$, esc, icon, fmtDate, relTime, fmtNum, debounce } from '../core/util.js';
 import { store, safeLS } from '../core/store.js';
 import { pageHead, badge, empty } from '../core/components.js';
-import { account, api, ROLE_LABEL, PROVIDER_LABEL, AUTH_ERRORS } from '../core/account.js';
+import { account, api, ROLE_LABEL, PROVIDER_LABEL, AUTH_ERRORS, authErrorText } from '../core/account.js';
 import { authFormHTML, mountAuthForm } from '../core/authui.js';
 import { avatarHTML } from '../core/layout.js';
 import { renderMarkdown } from '../core/md.js';
@@ -62,7 +62,7 @@ export const views = {
             <h1>مرحبًا بك</h1>
             <p class="muted">${esc(s.auth?.welcome || 'سجّل الدخول، أو أنشئ حسابًا جديدًا في ثوانٍ.')}</p>
           </div>
-          ${err ? `<div class="form-status err">${icon('alert')}<span>${esc(AUTH_ERRORS[err] || 'تعذر تسجيل الدخول. حاول مرة أخرى.')}</span></div>` : ''}
+          ${err ? `<div class="form-status err">${icon('alert')}<span>${esc(authErrorText(err, 'تعذر تسجيل الدخول. حاول مرة أخرى.'))}</span></div>` : ''}
           <div data-login-body>${loadingCard()}</div>
           <p class="muted small login-legal">${icon('shield')}<span>نحفظ اسمك وبريدك فقط، وكلمة المرور مشفّرة ولا يراها أحد. اقرأ <a href="/terms">شروط الاستخدام</a> و<a href="/privacy">سياسة الخصوصية</a>.</span></p>
         </div>

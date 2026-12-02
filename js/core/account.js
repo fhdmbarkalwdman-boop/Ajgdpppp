@@ -138,7 +138,10 @@ export async function finishSignIn() {
       : /unable to find email/i.test(desc) ? 'no_email'
         : /state is invalid|expired/i.test(desc) ? 'state'
           : p.get('error') === 'access_denied' ? 'cancelled' : 'exchange';
-    return { next: back, error: code, message: AUTH_ERRORS[code] + (code === 'exchange' && desc ? ` (${desc.slice(0, 120)})` : '') };
+    // the provider's own wording is kept (in parentheses) so the exact reason is visible on screen
+    const message = AUTH_ERRORS[code] + (desc ? ` (${desc.replace(/\+/g, ' ').slice(0, 160)})` : '');
+    safeSS.set(ERR_KEY, JSON.stringify({ code, message }));
+    return { next: back, error: code, message };
   }
   try {
     const r = await api('/api/auth/identity', { method: 'POST', body: { token: p.get('access_token') || '', provider: pending?.provider || '' } });
@@ -147,7 +150,9 @@ export async function finishSignIn() {
     sync(); emit();
     return { next, user: r.user };
   } catch (e) {
-    return { next: back, error: e.code || 'exchange', message: AUTH_ERRORS[e.code] || e.message };
+    const message = AUTH_ERRORS[e.code] || e.message;
+    safeSS.set(ERR_KEY, JSON.stringify({ code: e.code || 'exchange', message }));
+    return { next: back, error: e.code || 'exchange', message };
   }
 }
 
@@ -179,6 +184,12 @@ export async function api(path, { method = 'GET', body, signal } = {}) {
 
 export const ROLE_LABEL = { owner: 'صاحب الموقع', editor: 'محرر', member: 'عضو' };
 export const PROVIDER_LABEL = { google: 'Google', github: 'GitHub', password: 'البريد وكلمة المرور' };
+/* the full reason of the last failed Google / GitHub sign-in (with the provider's own words) */
+const ERR_KEY = 'am:auth-error';
+export function authErrorText(code, fallback = 'تعذر تسجيل الدخول. حاول مرة أخرى.') {
+  try { const j = JSON.parse(safeSS.get(ERR_KEY) || 'null'); if (j && j.code === code && j.message) return j.message; } catch { /* ignore */ }
+  return AUTH_ERRORS[code] || fallback;
+}
 export const AUTH_ERRORS = {
   not_configured: 'تسجيل الدخول بهذه الطريقة لم يُفعّل بعد على الموقع.',
   cancelled: 'أُلغي تسجيل الدخول.',
@@ -186,7 +197,7 @@ export const AUTH_ERRORS = {
   expired: 'انتهت صلاحية محاولة الدخول. حاول مرة أخرى.',
   exchange: 'تعذر التحقق من الحساب لدى مزوّد الخدمة. حاول مرة أخرى.',
   identity_unreachable: 'تعذر التحقق من الحساب الآن. حاول مرة أخرى بعد قليل.',
-  identity_closed: 'التسجيل بـ Google وGitHub مغلق حاليًا في إعدادات الموقع (Netlify Identity › Registration: Invite only).',
+  identity_closed: 'رُفض الدخول بـ Google/GitHub لأن تسجيل الحسابات الجديدة مغلق في Netlify Identity. الحل: لوحة Netlify › Project configuration › Identity › Registration preferences › Open.',
   no_email: 'لم نجد بريدًا موثّقًا في حسابك. أضف بريدًا موثّقًا إلى حساب GitHub (Settings › Emails) ثم أعد المحاولة.',
   unconfirmed: 'لم يكتمل الدخول: أرسلت Netlify رسالة تأكيد إلى بريدك. افتحها وأكّد البريد، ثم أعد المحاولة.',
   not_allowed: 'هذا الحساب ليس من حسابات إدارة الموقع.',

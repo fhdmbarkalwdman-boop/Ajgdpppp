@@ -14,6 +14,7 @@ import { PATH_ICON, GROUP_ICON, avatarHTML } from '../core/layout.js';
 import { SCHEMAS, EDITOR_COLLECTIONS, canEdit, PAGE_FORMS, SETTINGS_FORMS, HERO_FIELDS, HOME_SECTION_LABELS, ICON_CHOICES } from './schemas.js';
 import { renderFields, readForm, validate, showErrors, mountWidgets, getPath } from './forms.js';
 import { serverStatus, logout, AUTH_ERRORS, forget, passwordLogin } from './auth.js';
+import { authErrorText } from '../core/account.js';
 import { socialButtons, mountSocial, authField, wirePasswordHelpers } from '../core/authui.js';
 import { EXTRA_TABS, navCounts, communityPanel } from './extra.js';
 import { PLAY_TABS, PLAY_NAV } from './play-admin.js';
@@ -99,7 +100,7 @@ function loginScreen(st, query) {
       <h1>تسجيل الدخول</h1>
       <p class="muted">لوحة تحكم ${esc(store.settings.siteName)}.</p>
     </div>
-    ${err ? `<div class="form-status err">${icon('alert')}<span>${esc(AUTH_ERRORS[err] || 'تعذر تسجيل الدخول.')}</span></div>` : ''}
+    ${err ? `<div class="form-status err">${icon('alert')}<span>${esc(authErrorText(err, 'تعذر تسجيل الدخول.'))}</span></div>` : ''}
     <form data-pw class="stack auth-form" novalidate>
       ${emailField()}
       ${pwField('password', 'كلمة المرور', 'current-password')}
