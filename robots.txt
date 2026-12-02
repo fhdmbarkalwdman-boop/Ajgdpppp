@@ -1,0 +1,9 @@
+# robots.txt — عبدالله مبارك (https://abdullah-mubarak.netlify.app)
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /.netlify/
+Disallow: /netlify/
+
+Sitemap: https://abdullah-mubarak.netlify.app/sitemap.xml

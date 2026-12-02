@@ -1,0 +1,387 @@
+{
+ "meta": {
+  "schema": 3,
+  "version": "1.0",
+  "updatedAt": "2026-12-02T18:00:00.000Z",
+  "generator": "abdullah-mubarak-1.0"
+ },
+ "settings": {
+  "siteName": "عبدالله مبارك",
+  "fullName": "عبدالله مبارك",
+  "nameEn": "Abdullah Mubarak",
+  "tagline": "",
+  "heroOverline": "",
+  "heroTitle": "",
+  "heroText": "",
+  "heroNote": "",
+  "bioShort": "",
+  "avatar": "",
+  "email": "",
+  "socials": [],
+  "contactMode": "mailto",
+  "shop": {
+   "whatsapp": "",
+   "mode": "both"
+  },
+  "primary": "#ff4d2e",
+  "defaultTheme": "dark",
+  "radius": "sharp",
+  "hideEmpty": true,
+  "siteUrl": "https://abdullah-mubarak.netlify.app",
+  "seoDescription": "",
+  "ogImage": "/media/img/og-image.jpg",
+  "googleVerification": "VcZnekoepVQLZLXxOQ_7tWySBXmPJUEPIPnoz4ZLYEg",
+  "seoTitle": "",
+  "seoPages": {},
+  "footerText": "",
+  "copyrightYear": "2026",
+  "maintenance": {
+   "enabled": false,
+   "title": "الموقع قيد الصيانة",
+   "message": ""
+  },
+  "version": "1.0",
+  "versionDate": "2026-12-02",
+  "release": {
+   "enabled": false,
+   "id": "",
+   "from": "",
+   "until": "",
+   "title": "",
+   "text": "",
+   "items": []
+  }
+ },
+ "menu": [
+  {
+   "id": "home",
+   "label": "الرئيسية",
+   "path": "/",
+   "visible": true
+  },
+  {
+   "id": "g-me",
+   "label": "تعرّف عليّ",
+   "visible": true,
+   "children": [
+    {
+     "id": "about",
+     "label": "من أنا",
+     "path": "/about",
+     "visible": true
+    },
+    {
+     "id": "cv",
+     "label": "سيرتي الذاتية",
+     "path": "/cv",
+     "visible": true
+    },
+    {
+     "id": "skills",
+     "label": "خبراتي ومهاراتي",
+     "path": "/skills",
+     "visible": true
+    },
+    {
+     "id": "tools",
+     "label": "أدواتي المفضلة",
+     "path": "/tools",
+     "visible": true
+    },
+    {
+     "id": "learning",
+     "label": "ماذا أتعلم الآن؟",
+     "path": "/learning",
+     "visible": true
+    },
+    {
+     "id": "interests",
+     "label": "اهتماماتي",
+     "path": "/interests",
+     "visible": true
+    },
+    {
+     "id": "goals",
+     "label": "أهدافي المستقبلية",
+     "path": "/goals",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "g-work",
+   "label": "أعمالي",
+   "visible": true,
+   "children": [
+    {
+     "id": "projects",
+     "label": "مشاريعي",
+     "path": "/projects",
+     "visible": true
+    },
+    {
+     "id": "works",
+     "label": "أعمالي",
+     "path": "/works",
+     "visible": true
+    },
+    {
+     "id": "achievements",
+     "label": "إنجازاتي",
+     "path": "/achievements",
+     "visible": true
+    },
+    {
+     "id": "certificates",
+     "label": "شهاداتي ودوراتي",
+     "path": "/certificates",
+     "visible": true
+    },
+    {
+     "id": "initiatives",
+     "label": "مبادراتي",
+     "path": "/initiatives",
+     "visible": true
+    },
+    {
+     "id": "gallery",
+     "label": "معرض الصور",
+     "path": "/gallery",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "g-content",
+   "label": "المحتوى",
+   "visible": true,
+   "children": [
+    {
+     "id": "articles",
+     "label": "مقالاتي",
+     "path": "/articles",
+     "visible": true
+    },
+    {
+     "id": "news",
+     "label": "أخباري",
+     "path": "/news",
+     "visible": true
+    },
+    {
+     "id": "blog",
+     "label": "مدونتي",
+     "path": "/blog",
+     "visible": true
+    },
+    {
+     "id": "library",
+     "label": "مكتبتي الرقمية",
+     "path": "/library",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "g-topics",
+   "label": "المجالات",
+   "visible": true,
+   "children": [
+    {
+     "id": "tech",
+     "label": "التقنية والبرمجة",
+     "path": "/tech",
+     "visible": true
+    },
+    {
+     "id": "ai",
+     "label": "الذكاء الاصطناعي",
+     "path": "/ai",
+     "visible": true
+    },
+    {
+     "id": "cyber",
+     "label": "الأمن السيبراني",
+     "path": "/cybersecurity",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "g-play",
+   "label": "التفاعل",
+   "visible": true,
+   "children": [
+    {
+     "id": "contests",
+     "label": "المسابقات",
+     "path": "/contests",
+     "visible": true
+    },
+    {
+     "id": "daily",
+     "label": "سؤال اليوم",
+     "path": "/daily",
+     "visible": true
+    }
+   ]
+  },
+  {
+   "id": "services",
+   "label": "خدماتي",
+   "path": "/services",
+   "visible": true
+  },
+  {
+   "id": "contact",
+   "label": "تواصل معي",
+   "path": "/contact",
+   "visible": true
+  }
+ ],
+ "home": {
+  "sections": [
+   {
+    "id": "release",
+    "visible": true,
+    "title": "ما الجديد"
+   },
+   {
+    "id": "about",
+    "visible": true,
+    "title": "من أنا"
+   },
+   {
+    "id": "skills",
+    "visible": true,
+    "title": "ما أعمل به"
+   },
+   {
+    "id": "projects",
+    "visible": true,
+    "title": "مشاريع مختارة"
+   },
+   {
+    "id": "current",
+    "visible": true,
+    "title": "قيد العمل الآن"
+   },
+   {
+    "id": "achievements",
+    "visible": true,
+    "title": "محطات وإنجازات"
+   },
+   {
+    "id": "posts",
+    "visible": true,
+    "title": "آخر المقالات"
+   },
+   {
+    "id": "news",
+    "visible": true,
+    "title": "آخر الأخبار والتحديثات"
+   },
+   {
+    "id": "play",
+    "visible": true,
+    "title": "شارك وتفاعل"
+   },
+   {
+    "id": "ambitions",
+    "visible": true,
+    "title": "طموحاتي"
+   },
+   {
+    "id": "interests",
+    "visible": true,
+    "title": "اهتماماتي ومجالاتي"
+   },
+   {
+    "id": "social",
+    "visible": true,
+    "title": "تابعني"
+   },
+   {
+    "id": "cta",
+    "visible": false,
+    "title": "لنتواصل"
+   },
+   {
+    "id": "updates",
+    "visible": false,
+    "title": "آخر تحديثات الموقع"
+   },
+   {
+    "id": "stats",
+    "visible": false,
+    "title": "أرقام سريعة"
+   }
+  ]
+ },
+ "pages": {
+  "about": {
+   "intro": "",
+   "start": "",
+   "techInterests": "",
+   "eduInterests": "",
+   "vision": "",
+   "mission": "",
+   "values": [],
+   "goals": "",
+   "future": "",
+   "learningAreas": []
+  },
+  "cv": {
+   "headline": "",
+   "education": "",
+   "languages": "",
+   "note": ""
+  },
+  "topics": {
+   "tech": {
+    "title": "التقنية والبرمجة",
+    "intro": "",
+    "points": [],
+    "path": [],
+    "tags": []
+   },
+   "ai": {
+    "title": "الذكاء الاصطناعي",
+    "intro": "",
+    "points": [],
+    "path": [],
+    "tags": []
+   },
+   "cyber": {
+    "title": "الأمن السيبراني",
+    "intro": "",
+    "points": [],
+    "path": [],
+    "tags": []
+   }
+  },
+  "aboutSite": "هذا الموقع هو مساحتي الشخصية على الإنترنت. بنيته بـ HTML وCSS وJavaScript دون أطر عمل ضخمة، ويُنشر على Netlify. المحتوى المنشور محفوظ في ملف بيانات مع الموقع ليصل إليك بسرعة، أما حسابات الأعضاء والتعليقات والمقالات المقترحة فمحفوظة في قاعدة بيانات Netlify المدمجة، وتفضيلاتك (مثل الوضع الليلي والمفضلة) في متصفحك فقط.",
+  "privacy": "## خصوصيتك مهمة\nهذا موقع شخصي لا يستخدم أدوات تتبع ولا إعلانات ولا ملفات تعريف ارتباط تسويقية. تصفّح الموقع لا يحتاج حسابًا.\n\n## عند تسجيل الدخول\nتسجيل الدخول اختياري، ويتم بحساب Google أو GitHub. نحفظ في قاعدة بيانات الموقع (Netlify Blobs) ما يلزم فقط: اسمك، وبريدك الإلكتروني الموثّق، وصورة حسابك، وتاريخ انضمامك وآخر دخول. لا نطّلع على كلمة مرورك ولا نحفظها، ولا نطلب أي صلاحية أخرى على حسابك.\n\n## التعليقات والمقالات\nالتعليقات والإعجابات والمقالات التي ترسلها تُحفظ مرتبطة بحسابك. يظهر للزوار اسمك وصورتك ونص التعليق فقط، ولا يظهر بريدك لأحد غير إدارة الموقع. يُراجع صاحب الموقع التعليقات والمقالات قبل نشرها.\n\n## جلسة الدخول\nنستخدم ملف تعريف ارتباط واحدًا آمنًا (HttpOnly) لإبقائك مسجّلًا لمدة 30 يومًا، ويمكنك تسجيل الخروج من كل الأجهزة من صفحة «حسابي».\n\n## حذف بياناتك\nمن صفحة «حسابي» يمكنك تغيير اسمك أو حذف حسابك نهائيًا في أي وقت. عند الحذف تُزال بياناتك، وتبقى تعليقاتك المنشورة باسم «عضو سابق».\n\n## ما يُحفظ في متصفحك\nيحفظ الموقع بعض التفضيلات في متصفحك فقط، مثل الوضع الليلي وحجم الخط والمفضلة ومسودات الرسائل والتعليقات والمقالات حتى لا تضيع إذا حدّثت الصفحة. يمكنك حذفها بمسح بيانات الموقع من المتصفح.\n\n## نموذج التواصل\nعند إرسال رسالة يُفتح تطبيق البريد في جهازك لترسلها بنفسك، أو تُرسل عبر خدمة النماذج في Netlify إذا كانت مفعّلة. لا تُستخدم بياناتك إلا للرد عليك.\n\n## الاستضافة\nيُستضاف الموقع على Netlify التي قد تحتفظ بسجلات تقنية عامة لتشغيل الخدمة وحمايتها.\n\n## التواصل\nلأي استفسار حول الخصوصية استخدم صفحة «تواصل معي».",
+  "terms": "## شروط الاستخدام\nباستخدامك هذا الموقع فإنك توافق على الشروط التالية.\n\n## الحسابات\nيمكن لأي شخص التسجيل بحساب Google أو GitHub. أنت مسؤول عما يُنشر من حسابك، ويحق لإدارة الموقع إيقاف أي حساب يخالف هذه الشروط.\n\n## التعليقات\nالتعليق والرد والإعجاب متاحة للأعضاء المسجلين فقط. اكتب باحترام، ولا تنشر إساءة أو عنصرية أو إعلانات أو روابط مضللة أو بيانات شخصية لغيرك. قد تُراجع التعليقات قبل نشرها، ويحق للإدارة إخفاء أو حذف أي تعليق مخالف.\n\n## المقالات المقترحة\nعند إرسال مقال تؤكد أنه من كتابتك وأن لك حق نشره. يُراجع المقال قبل نشره، وقد يُعدَّل تنسيقه أو عنوانه قليلًا، ويُنشر باسمك. يمكنك طلب حذفه لاحقًا عبر صفحة «تواصل معي».\n\n## المحتوى\nالمحتوى المنشور في الموقع من نصوص وتصاميم ومشاريع يعود لصاحب الموقع ما لم يُذكر خلاف ذلك، والمقالات المقترحة تعود لكتّابها. يمكنك مشاركة الروابط والاقتباس القصير مع ذكر المصدر.\n\n## الروابط الخارجية\nقد يحتوي الموقع على روابط لمواقع أخرى، ولست مسؤولًا عن محتواها أو سياساتها.\n\n## دقة المعلومات\nأحرص على دقة ما أنشره، وأوضح حالة كل مشروع (مكتمل أو قيد التطوير أو فكرة مستقبلية) حتى لا يُفهم خلاف الواقع.\n\n## التعديلات\nقد تُحدّث هذه الشروط عند الحاجة، ويظهر تاريخ آخر تحديث في سجل الإصدارات."
+ },
+ "collections": {
+  "interests": [],
+  "skills": [],
+  "achievements": [],
+  "projects": [],
+  "works": [],
+  "posts": [],
+  "gallery": [],
+  "certificates": [],
+  "news": [],
+  "library": [],
+  "initiatives": [],
+  "services": [],
+  "faq": [],
+  "goals": [],
+  "learning": [],
+  "tools": [],
+  "pages": [],
+  "changelog": []
+ }
+}
